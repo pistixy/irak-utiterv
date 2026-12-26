@@ -1,3 +1,5 @@
+> **Next trip (draft):** [Agadir → Dakar, March 2027](agadir-dakar-2027/README.md)
+
 # Iraqi Kurdistan – backpacking loop (8–15 November 2026)
 
 **Map:** [Iraq_route_map.png](Iraq_route_map.png) (7591×4113 px, zoomable) · smaller file: [Iraq_route_map.jpg](Iraq_route_map.jpg)
