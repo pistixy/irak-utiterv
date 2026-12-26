@@ -1,4 +1,4 @@
-> **Next trip (draft):** [Agadir → Dakar, March 2027](agadir-dakar-2027/README.md)
+> **Next trip (drafts, March 2027):** [Agadir → Dakar](agadir-dakar-2027/README.md) · [Iran → Yerevan](iran-yerevan-2027/README.md)
 
 # Iraqi Kurdistan – backpacking loop (8–15 November 2026)
 
