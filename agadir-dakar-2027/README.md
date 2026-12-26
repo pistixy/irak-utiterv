@@ -35,7 +35,7 @@ Wizz Air announced Bratislava–Agadir as a year-round **Tuesday and Saturday** 
 | 16 | Sun 28 Mar | Fly home | Plane |
 | 17 | Mon 29 Mar | Arrive | Home |
 
-**More comfort:** replace the night bus with a flight from Agadir to Dakhla (probably via Casablanca; price not verified).
+**No domestic flights.** For more comfort, break the bus ride with a night in Laayoune and spend one day less in Dakhla.
 
 **More desert:** Atar, Terjit and Chinguetti in Mauritania need about 3 extra days. Drop day 8, day 11 and Lompoul. This removes most of the rest time, and the security advice for the area must be checked first.
 
