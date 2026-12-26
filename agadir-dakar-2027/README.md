@@ -3,7 +3,8 @@
 > **Draft, researched 26 December 2026.** No fare below is a live March 2027 quote. Items marked *(est.)* are planning estimates, not sourced prices.
 
 - **Out:** Bratislava (BTS) → Agadir (AGA), **Saturday 13 March**, direct
-- **Home:** Dakar (DSS) → Budapest, **Sunday 28 March**, 1 stop, landing by **Easter Monday, 29 March**
+- **Airports:** Vienna, Bratislava and Budapest are all equally fine, in both directions
+- **Home:** Dakar (DSS) → Vienna / Budapest / Bratislava, whichever is cheapest, **Sunday 28 March**, 1 stop, landing by **Easter Monday, 29 March**
 - **Leave needed: 8 days** (16–19 and 22–25 March). 15 March, Good Friday (26 March) and Easter Monday are public holidays.
 - **Countries:** Morocco / Western Sahara, Mauritania, Senegal
 
@@ -43,7 +44,7 @@ Wizz Air announced Bratislava–Agadir as a year-round **Tuesday and Saturday** 
 | Item | EUR | Basis |
 |---|---|---|
 | Bratislava → Agadir | 40–100 | Launch fare from €39.99; upper end *(est.)*, baggage extra |
-| Dakar → Budapest, 1 stop | 220–460 | Undated/other-month fares: Vienna from about €220–250, Budapest listed at €460 |
+| Dakar → Vienna / Budapest, 1 stop | 220–460 | Undated/other-month fares: Vienna from about €220–250, Budapest listed at €460 |
 | Agadir → Dakhla bus | ~50 | From 535 MAD |
 | Dakhla → Nouadhibou | 27–40 | 290–400 MAD |
 | Other ground transport | ~60 | *(est.)* |
@@ -53,7 +54,7 @@ Wizz Air announced Bratislava–Agadir as a year-round **Tuesday and Saturday** 
 | Activities | ~100 | *(est.)* |
 | **Total** | **~1,130–1,680** | Without insurance and vaccinations |
 
-The flight home decides the total. **Check Vienna too:** it looked much cheaper than Budapest and is about an hour from Bratislava.
+The flight home decides the total. **Check Vienna first:** the fares found were about half of the Budapest one, so the lower end of the total is the more likely one.
 
 ## Visas and health
 - **Morocco:** no visa for Hungarians for short stays.
@@ -69,7 +70,7 @@ The flight home decides the total. **Check Vienna too:** it looked much cheaper 
 - Insurance must explicitly cover all countries, including Western Sahara.
 
 ## Book in this order
-1. [ ] Check live fares for Dakar → Budapest / Bratislava / Vienna on 28 March. If too expensive, stop and reconsider.
+1. [ ] Check live fares for Dakar → Vienna / Budapest / Bratislava on 28 March. If too expensive, stop and reconsider.
 2. [ ] Check Bratislava → Agadir on 13 March on wizzair.com (06:30 → 10:15 was listed for the route, but only for Tuesdays)
 3. [ ] Book both flights on the same day
 4. [ ] Insurance, travel clinic
